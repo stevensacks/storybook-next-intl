@@ -1,7 +1,9 @@
-import type {Preview} from '@storybook/react-vite';
+import {definePreview} from '@storybook/react-vite';
+import nextIntlAddon from '../src';
 import nextIntl from './nextIntl';
 
-const preview: Preview = {
+export default definePreview({
+    addons: [nextIntlAddon()],
     initialGlobals: {
         locale: 'en',
         locales: {
@@ -22,6 +24,4 @@ const preview: Preview = {
         },
         nextIntl,
     },
-};
-
-export default preview;
+});
