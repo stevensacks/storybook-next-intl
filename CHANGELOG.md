@@ -1,3 +1,22 @@
+# v11.0.0 (Thu Dec 03 2026)
+
+#### 💥 Breaking Change
+
+- feat!: bump major version for Storybook 11 peer dependency support [#22](https://github.com/stevensacks/storybook-next-intl/pull/22) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🐛 Bug Fix
+
+- chore: depend on stable Storybook 11 and storybook-i18n 11.0.0 [#26](https://github.com/stevensacks/storybook-next-intl/pull/26) ([@stevensacks](https://github.com/stevensacks))
+- feat: export definePreviewAddon for CSF Factories [#25](https://github.com/stevensacks/storybook-next-intl/pull/25) ([@stevensacks](https://github.com/stevensacks))
+- chore: bump storybook-i18n to 11.0.0-next.2 [#24](https://github.com/stevensacks/storybook-next-intl/pull/24) ([@stevensacks](https://github.com/stevensacks))
+- chore: update to Storybook 11 beta [#23](https://github.com/stevensacks/storybook-next-intl/pull/23) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v10.1.4 (Tue Sep 15 2026)
 
 #### 🐛 Bug Fix
