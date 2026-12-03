@@ -1,15 +1,18 @@
 # Storybook next-intl addon
 
+[![npm version](https://img.shields.io/npm/v/storybook-next-intl)](https://www.npmjs.com/package/storybook-next-intl) [![npm downloads](https://img.shields.io/npm/dm/storybook-next-intl)](https://www.npmjs.com/package/storybook-next-intl) [![license](https://img.shields.io/npm/l/storybook-next-intl)](https://github.com/stevensacks/storybook-next-intl/blob/main/LICENSE)
+
 Easy next-intl Storybook integration.
 
-Required Peer Dependencies:
-* 10.x - storybook - `^10.0.0`
-* 2.x - storybook - `^9.0.0`
-* 1.x - storybook - `^8.2.0`
-
-* next-intl - `^3.0.0 || ^4.0.0`
-
 This Storybook addon assumes your project is already set up with [next-intl](https://next-intl-docs.vercel.app/), and that it is properly configured and working.
+
+## Versions
+
+The major version of this addon matches the major version of Storybook: use 11.x with Storybook 11, 10.x with Storybook 10, and so on.
+
+Version 11.x also requires:
+
+- next-intl `^3.0.0 || ^4.0.0`
 
 ## Installation
 
